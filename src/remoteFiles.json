@@ -1,20 +1,17 @@
 [
   {
     "id": 1,
-    "name": "Arquivo 'teste.pdf'",
-    "url": "https://eppge.fgv.br/sites/default/files/teste.pdf",
-    "size": "10MB"
+    "name": "Arquivo 1 'lorem-ipsum.pdf' (332 KB)",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/lorem-ipsum.pdf"
   },
   {
     "id": 2,
-    "name": "Arquivo 2 'teste.pdf'",
-    "url": "https://www.fclar.unesp.br/Home/Pesquisa/GruposdePesquisa/EstudosdaSexualidade/teste.pdf",
-    "size": "100MB"
+    "name": "Arquivo 2 'Walltopia-Presentation.pdf' (6.91 MB)",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/Walltopia-Presentation.pdf"
   },
   {
     "id": 3,
-    "name": "Arquivo 3 'teste.pdf'",
-    "url": "https://appsindicato.org.br/teste-downloads/",
-    "size": "70MB"
+    "name": "Arquivo 3 'Screenshot.png' (241 KB)",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/Screenshot.png"
   }
 ]

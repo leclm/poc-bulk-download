@@ -1,12 +1,11 @@
 import { useState } from "react";
-import files from "./localFiles.json";
-// import files from "./remoteFiles.json";
+// import files from "./localFiles.json";
+import files from "./remoteFiles.json";
 
 type FileItem = {
   id: number;
   name: string;
   url: string;
-
 };
 
 function App() {
