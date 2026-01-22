@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Arquivo lorem-ipsum.pdf", "url": "/files/lorem-ipsum.pdf" },
+  { "id": 2, "name": "Arquivo screenshot", "url": "/files/screenshot.png" },
+  { "id": 3, "name": "Arquivo Walltopia-Presentation.pdf", "url": "/files/Walltopia-Presentation.pdf" }
+]
