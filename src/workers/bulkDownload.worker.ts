@@ -7,11 +7,11 @@ const CONCURRENCY_LIMIT = 3;
 
 type WorkerMessage =
   | {
-      type: 'START';
-      payload: {
-        files: FileItem[];
-      };
+    type: 'START';
+    payload: {
+      files: FileItem[];
     };
+  };
 
 function postProgress(
   completed: number,
@@ -37,8 +37,10 @@ async function downloadSingleFile(
     throw new Error(`Erro ao baixar ${file.name}`);
   }
 
-  const blob = await response.blob();
-  zip.file(file.name, blob);
+  const arrayBuffer = await response.arrayBuffer();
+  zip.file(file.name, arrayBuffer, {
+    binary: true,
+  });
 }
 
 async function downloadFilesInParallel(
@@ -75,7 +77,14 @@ self.onmessage = async (event: MessageEvent<WorkerMessage>) => {
   try {
     const zip = await downloadFilesInParallel(files, CONCURRENCY_LIMIT);
 
-    const zipBlob = await zip.generateAsync({ type: 'blob' });
+    const zipBlob = await zip.generateAsync({
+      type: 'blob',
+      mimeType: 'application/zip',
+      streamFiles: true,
+      compression: 'DEFLATE',
+      compressionOptions: { level: 6 },
+    });
+
 
     self.postMessage({
       type: 'DONE',

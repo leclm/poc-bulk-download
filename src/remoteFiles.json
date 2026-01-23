@@ -1,17 +1,22 @@
 [
   {
     "id": 1,
-    "name": "Arquivo 1 'lorem-ipsum.pdf' (332 KB)",
+    "name": "lorem-ipsum.pdf",
     "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/lorem-ipsum.pdf"
   },
   {
     "id": 2,
-    "name": "Arquivo 2 'Walltopia-Presentation.pdf' (6.91 MB)",
+    "name": "walltopia-Presentation.pdf",
     "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/Walltopia-Presentation.pdf"
   },
   {
     "id": 3,
-    "name": "Arquivo 3 'Screenshot.png' (241 KB)",
+    "name": "screenshot.png",
     "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/Screenshot.png"
+  },
+  {
+    "id": 4,
+    "name": "lerolero.docx",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/lerolero.docx"
   }
 ]
