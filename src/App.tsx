@@ -1,16 +1,14 @@
 import { useState } from "react";
 // import files from "./localFiles.json";
 import files from "./remoteFiles.json";
-
-type FileItem = {
-  id: number;
-  name: string;
-  url: string;
-};
+import type { FileItem } from "./utils/constants";
+import { useBulkDownloadWorker } from "./hooks/useBulkDownload";
 
 function App() {
   const [selected, setSelected] = useState<number[]>([]);
   const [loading, setLoading] = useState(false);
+
+  const { start, progress, error } = useBulkDownloadWorker();
 
   const handleDownload = () => {
     const selectedFiles = (files as FileItem[]).filter(f =>
@@ -23,6 +21,7 @@ function App() {
     }
 
     setLoading(true);
+    start(selectedFiles)
   };
 
   const typedFiles = files as FileItem[];
@@ -34,6 +33,10 @@ function App() {
         : [...prev, id]
     );
   };
+
+   if (progress && progress.completed === progress.total) {
+    setTimeout(() => setLoading(false), 300);
+  }
 
   return (
     <div className="app-container">
@@ -51,6 +54,10 @@ function App() {
             <span>{file.name}</span>
           </div>
         ))}
+
+        <button className="select-all-button" onClick={() => setSelected(typedFiles.map(file => file.id))}>
+          Selecionar todos
+        </button>        
       </div>
 
       <button
@@ -61,7 +68,14 @@ function App() {
         {loading ? "Processando..." : "Download selecionados"}
       </button>
 
-      {loading && <p className="loading-text">Gerando ZIP, aguarde...</p>}
+      {loading && progress && (
+        <p className="loading-text">
+          Baixando {progress.current} ({progress.completed}/
+          {progress.total})
+        </p>
+      )}
+
+      {error && <p style={{ color: 'red' }}>{error}</p>}
     </div>
   );
 

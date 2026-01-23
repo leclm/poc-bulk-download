@@ -24,6 +24,22 @@ body {
   font-size: 24px;
 }
 
+.select-all-button {
+  background: #168f30;
+  color: white;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.select-all-button:hover:not(:disabled) {
+  background: #115720;
+}
+
 .file-list {
   display: flex;
   flex-direction: column;
