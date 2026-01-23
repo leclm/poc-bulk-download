@@ -3,7 +3,7 @@ import type { FileItem, WorkerResponse } from "../utils/constants";
 
 /// <reference lib="webworker" />
 
-const CONCURRENCY_LIMIT = 3;
+const CONCURRENCY_LIMIT = 10;
 
 type WorkerMessage =
   | {
