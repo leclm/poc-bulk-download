@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 // import files from "./localFiles.json";
-// import files from "./remoteFiles.json";
+import remoteFiles from "./remoteFiles.json";
 import type { FileItem } from "./utils/constants";
 import { CircularProgress } from "@mui/material";
 import { useBulkDownloadWorker } from "./hooks/useBulkDownload";
@@ -15,8 +15,10 @@ function App() {
 
   const { start, progress, error } = useBulkDownloadWorker();
 
+  const typedFiles = [...files, ...remoteFiles] as FileItem[];
+
   const handleDownload = () => {
-    const selectedFiles = (files as FileItem[]).filter(f =>
+    const selectedFiles = typedFiles.filter(f =>
       selected.includes(f.id)
     );
 
@@ -28,8 +30,6 @@ function App() {
     setLoading(true);
     start(selectedFiles)
   };
-
-  const typedFiles = files as FileItem[];
 
   const toggleSelect = (id: number) => {
     setSelected(prev =>
