@@ -22,7 +22,7 @@ export function usePexels(query = "nature", perPage = 10) {
 
         setFiles(mapped);
       })
-      .catch(() => setError("Erro ao carregar imagens"))
+      .catch(() => setError("Error loading images"))
       .finally(() => setLoading(false));
 
     return () => {

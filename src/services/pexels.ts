@@ -8,6 +8,6 @@ export async function searchPexels(query = "nature", perPage = 10) {
     }
   );
 
-  if (!res.ok) throw new Error("Erro ao buscar imagens");
+  if (!res.ok) throw new Error("Error loading images");
   return res.json();
 }

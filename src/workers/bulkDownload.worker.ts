@@ -34,7 +34,7 @@ async function downloadSingleFile(
 ) {
   const response = await fetch(file.url);
   if (!response.ok) {
-    throw new Error(`Erro ao baixar ${file.name}`);
+    throw new Error(`Error downloading ${file.name}`);
   }
 
   const arrayBuffer = await response.arrayBuffer();
@@ -95,7 +95,7 @@ self.onmessage = async (event: MessageEvent<WorkerMessage>) => {
       type: 'ERROR',
       payload: {
         message:
-          error instanceof Error ? error.message : 'Erro inesperado',
+          error instanceof Error ? error.message : 'Unexpected error occurred',
       },
     } satisfies WorkerResponse);
   }

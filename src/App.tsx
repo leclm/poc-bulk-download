@@ -23,7 +23,7 @@ function App() {
     );
 
     if (!selectedFiles.length) {
-      alert("Selecione pelo menos um arquivo");
+      alert("Select at least one file to download");
       return;
     }
 
@@ -53,7 +53,7 @@ function App() {
 
   return (
     <div className="app-container">
-      <h1>POC - Download em lote</h1>
+      <h1>POC - Bulk Download</h1>
 
       {loadingFiles ? (
         <div style={{ display: "flex", justifyContent: "center", margin: 16 }}>
@@ -74,7 +74,7 @@ function App() {
           ))}
 
         <button className="select-all-button" onClick={() => setSelected(typedFiles.map(file => file.id))}>
-          Selecionar todos
+          Select All
         </button>   
 
         <button
@@ -82,21 +82,21 @@ function App() {
           onClick={handleDownload}
           disabled={loading}
         >
-          {loading ? "Processando..." : "Download selecionados"}
+          {loading ? "Processing..." : "Download Selected"}
         </button>    
       </div>
       )}
 
       {loading && progress && (
         <p className="loading-text">
-          Baixando {progress.current} ({progress.completed}/
+          Downloading {progress.current} ({progress.completed}/
           {progress.total})
         </p>
       )}
 
       {error && <p style={{ color: 'red' }}>{error}</p>}
 
-      <h2 className="timer">⏱ Tempo ativo: {time}s</h2>
+      <h2 className="timer">⏱ Active time: {time}s</h2>
     </div>
   );
 
