@@ -15,8 +15,48 @@
     "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/Screenshot.png"
   },
   {
-    "id": 4,
-    "name": "lerolero.docx",
-    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/lerolero.docx"
+    "id": 5,
+    "name": "5-mB-sample-pdf-file.pdf",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/5-mB-sample-pdf-file.pdf"
+  },
+  {
+    "id": 6,
+    "name": "5-mB-sample-pdf-file-2.pdf",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/5-mB-sample-pdf-file-2.pdf"
+  },
+  {
+    "id": 7,
+    "name": "10-mB-sample-pdf-file.pdf",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/10-mB-sample-pdf-file.pdf"
+  },
+  {
+    "id": 8,
+    "name": "10-mB-sample-pdf-file-2.pdf",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/10-mB-sample-pdf-file-2.pdf"
+  },
+  {
+    "id": 9,
+    "name": "15-mB-sample-pdf-file.pdf",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/15-mB-sample-pdf-file.pdf"
+  },
+  {
+    "id": 10,
+    "name": "15-mB-sample-pdf-file-2.pdf",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/15-mB-sample-pdf-file-2.pdf"
+  },
+  {
+    "id": 11,
+    "name": "15-mB-sample-pdf-file-3.pdf",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/15-mB-sample-pdf-file-3.pdf"
+  },
+  {
+    "id": 12,
+    "name": "20-mB-sample-pdf-file.pdf",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/20-mB-sample-pdf-file.pdf"
+  },
+  {
+    "id": 13,
+    "name": "20-mB-sample-pdf-file-2.pdf",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/20-mB-sample-pdf-file-2.pdf"
   }
 ]
