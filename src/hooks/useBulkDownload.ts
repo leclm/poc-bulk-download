@@ -34,7 +34,7 @@ export function useBulkDownloadWorker() {
           const url = URL.createObjectURL(event.data.payload.blob);
           const a = document.createElement('a');
           a.href = url;
-          a.download = 'arquivos.zip';
+          a.download = 'poc-bulk-download.zip';
           a.click();
           URL.revokeObjectURL(url);
           break;
