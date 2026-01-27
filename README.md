@@ -12,13 +12,13 @@
 
 - **Frontend**: React.js + TypeScript  
 - **Background Processing**: Web Workers  
-- **ZIP Generation**: JSZip  
+- **ZIP Generation**: [JSZip](https://stuk.github.io/jszip/)   
 - **Architecture**: Custom hooks for data fetching and background processing  
 - **Data Sources**:
 - Local JSON file (`remoteFiles.json`) 
   - [https://github.com/leclm/poc-bulk-download-files.git](https://github.com/leclm/poc-bulk-download-files.git)
 - External API (via custom hook `usePexels`)
-  - [https://www.pexels.com/api/documentation/](https://www.pexels.com/api/documentation/)   
+  - [https://www.pexels.com/api/documentation/](https://www.pexels.com/api/documentation/)
 
 ## 🎯 Installation & Setup
 
