@@ -31,17 +31,22 @@
   },
   {
     "id": 7,
-    "name": "15-mB-sample-pdf-file-3.pdf",
-    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/15-mB-sample-pdf-file-3.pdf"
-  },
-  {
-    "id": 8,
     "name": "20-mB-sample-pdf-file.pdf",
     "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/20-mB-sample-pdf-file.pdf"
   },
   {
-    "id": 9,
+    "id": 8,
     "name": "20-mB-sample-pdf-file-2.pdf",
     "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/20-mB-sample-pdf-file-2.pdf"
+  },
+  {
+    "id": 9,
+    "name": "100-mB-sample-pdf-file.pdf",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/100-mB-sample-pdf-file.pdf"
+  },
+  {
+    "id": 10,
+    "name": "100-mB-sample-pdf-file-2.pdf",
+    "url": "https://raw.githubusercontent.com/leclm/poc-bulk-download-files/main/100-mB-sample-pdf-file-2.pdf"
   }
 ]
