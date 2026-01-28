@@ -1,34 +1,23 @@
 import { useEffect, useState } from "react";
-// import files from "./localFiles.json";
 import remoteFiles from "./remoteFiles.json";
 import type { FileItem } from "./utils/constants";
 import { CircularProgress } from "@mui/material";
-import { useBulkDownloadWorker } from "./hooks/useBulkDownload";
 import { usePexels } from "./hooks/usePexels";
+import { useBulkDownloadStream } from "./hooks/useBulkDownloadStream";
 
 function App() {
   const { files, loading: loadingFiles } = usePexels("nature", 10);
   const [selected, setSelected] = useState<number[]>([]);
   const [loading, setLoading] = useState(false);
-
   const [time, setTime] = useState(0);
-
-  const { start, progress, error } = useBulkDownloadWorker();
-
   const typedFiles = [...files, ...remoteFiles] as FileItem[];
-
+  const { start, progress, error } = useBulkDownloadStream();
   const handleDownload = () => {
     const selectedFiles = typedFiles.filter(f =>
       selected.includes(f.id)
     );
 
-    if (!selectedFiles.length) {
-      alert("Select at least one file to download");
-      return;
-    }
-
-    setLoading(true);
-    start(selectedFiles)
+    start(selectedFiles);
   };
 
   const toggleSelect = (id: number) => {
@@ -39,7 +28,7 @@ function App() {
     );
   };
 
-   if (progress && progress.completed === progress.total) {
+  if (progress && progress.completed === progress.total) {
     setTimeout(() => setLoading(false), 300);
   }
 
@@ -73,18 +62,18 @@ function App() {
             </div>
           ))}
 
-        <button className="select-all-button" onClick={() => setSelected(typedFiles.map(file => file.id))}>
-          Select All
-        </button>   
+          <button className="select-all-button" onClick={() => setSelected(typedFiles.map(file => file.id))}>
+            Select All
+          </button>
 
-        <button
-          className="download-button"
-          onClick={handleDownload}
-          disabled={loading}
-        >
-          {loading ? "Processing..." : "Download Selected"}
-        </button>    
-      </div>
+          <button
+            className="download-button"
+            onClick={handleDownload}
+            disabled={loading}
+          >
+            {loading ? "Processing..." : "Download Selected"}
+          </button>
+        </div>
       )}
 
       {loading && progress && (
